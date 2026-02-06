@@ -1,0 +1,5 @@
+# Ignorar arquivos de dados e banco
+database/
+data/processed/
+__pycache__/
+*.db
